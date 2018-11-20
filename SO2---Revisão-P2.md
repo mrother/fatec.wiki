@@ -98,7 +98,7 @@
 	- **Software binário** é o resultado do processo de _compilação_ do código fonte, que interpreta os comandos e "traduz" para um formato que o computador entenda.
 
 	8.8. Comando make e arquivo Makefile
-	- `make`: é um arquivo que automatiza a realização de tarefas, definidas no arquivo Makefile;
+	- `make`: é um programa que automatiza a realização de tarefas, definidas no arquivo Makefile;
 	- `Makefile`: é um arquivo texto de formato pré-definido, com instruções para serem realizadas pelo comando make.
 
 	8.9. Comando `strace`
